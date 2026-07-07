@@ -1,9 +1,9 @@
-package com.me;
+package com.me.udp;
 import java.net.*;
 import java.io.*;
 
 public class UDPClient {
-     static void main(String args[]) {
+    public static void main(String args[]) {
         // args[0] = the message to send
         // args[1] = the server's hostname/IP
         try {

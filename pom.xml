@@ -12,6 +12,7 @@
         <module>Threads</module>
         <module>Serialization</module>
         <module>Sockets</module>
+        <module>rmi</module>
     </modules>
 
     <properties>

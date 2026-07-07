@@ -1,9 +1,9 @@
-package com.me;
+package com.me.udp;
 import java.net.*;
 import java.io.*;
 
 public class UDPServer {
-     static void main() {
+    public static void main(String[] args) {
         System.out.println("The server is running...");
         try {
             // Bind to port 6789 — waits for packets on this port
